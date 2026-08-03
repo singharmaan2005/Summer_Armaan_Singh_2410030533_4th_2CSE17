@@ -13,8 +13,8 @@ This repository contains the documents and resources related to my Summer Intern
 
 ## Contents
 - Summer Internship Report (PDF)
-- Supporting documents (if applicable)
-- Certificates (if applicable)
+- Offer Letter
+- Course Certificate
 
 ## Objective
 The purpose of this repository is to maintain and showcase the work completed during the Summer Internship as part of the academic curriculum.
